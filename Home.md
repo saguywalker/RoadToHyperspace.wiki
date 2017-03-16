@@ -5,4 +5,4 @@
 * **look the DVD Cover in DVDCover.png.**
 * **watch the vdo presentation in VdoPresentation.mp4.**
 
-* ***All above are on the releases!**
+* **All above are on the releases!**
