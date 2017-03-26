@@ -8,8 +8,8 @@
 
 3. What are the primitive data types supported by Java? What is “Autoboxing and Unboxing”? 
 
-     -Autoboxing is a conversion of primitive data types to wrapper class (double to Double)
-     -Unboxing is a conversion of wrapper class to primitive data types (Integer to int)
+     -Autoboxing is a conversion of primitive data types to wrapper class (double to Double)  
+      -Unboxing is a conversion of wrapper class to primitive data types (Integer to int)
 
 4. What does the “static” keyword as seen in “public static void main(String[] args)” mean?
 
